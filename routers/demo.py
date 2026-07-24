@@ -205,7 +205,7 @@ What Happens Next?
 
 <div style="text-align:center;margin:40px 0;">
 
-<a href="https://the-deutsch-brucke-be.vercel.app/"
+<a href="https://thedeutschbrucke.vercel.app/"
 style="
 background:#B91C1C;
 color:white;
